@@ -1,6 +1,6 @@
 ### A wiki project to collect information about Greek traditions and folk music festivals
 
-- Kriti
+- [Creta](https://github.com/tzovas/panigiria/wiki/Creta)
   - Lasithi
   - Irakleio
 - Sporades
