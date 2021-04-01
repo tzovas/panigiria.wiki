@@ -1,1 +1,1 @@
-Lala
+This is a footer, I am not sure what exactly is this
